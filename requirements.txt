@@ -1,0 +1,15 @@
+# Cyber X Guardian - Endpoint Security Platform
+# Python 3.12+
+
+psutil>=5.9.8
+watchdog>=4.0.0
+scapy>=2.5.0
+yara-python>=4.5.0
+cryptography>=42.0.0
+PyQt6>=6.6.0
+PyQt6-Charts>=6.6.0
+reportlab>=4.1.0
+requests>=2.31.0
+pefile>=2023.2.7
+python-dateutil>=2.9.0
+Pillow>=10.2.0

@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "description": "Local Indicators of Compromise for Cyber X Guardian",
+  "hashes_sha256": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ],
+  "filenames": [
+    "mimikatz.exe",
+    "procdump.exe",
+    "pwdump.exe",
+    "lazagne.exe",
+    "cobaltstrike.exe",
+    "beacon.exe",
+    "keylogger.exe",
+    "ransomware.exe",
+    "cryptolocker.exe"
+  ],
+  "suspicious_strings": [
+    "This program cannot be run in DOS mode",
+    "VirtualAlloc",
+    "WriteProcessMemory",
+    "CreateRemoteThread",
+    "powershell -enc",
+    "IEX(New-Object",
+    "Invoke-Mimikatz",
+    "cmd.exe /c whoami",
+    "bitcoin",
+    "your files have been encrypted"
+  ],
+  "malware_families": {
+    "trojan": ["trojan", "dropper", "payload"],
+    "spyware": ["spyware", "stealer", "infostealer"],
+    "keylogger": ["keylog", "keystroke", "GetAsyncKeyState"],
+    "backdoor": ["backdoor", "reverse_shell", "bind_shell", "meterpreter"],
+    "worm": ["worm", "spread", "autorun.inf"],
+    "ransomware": ["ransom", "encrypted", "decrypt", "bitcoin", ".locked"]
+  }
+}

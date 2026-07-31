@@ -1,0 +1,4 @@
+# Known malicious / high-risk IPs (sample educational list)
+# Format: one IP per line, comments start with #
+0.0.0.0
+127.0.0.1
